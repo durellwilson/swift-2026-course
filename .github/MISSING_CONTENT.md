@@ -1,5 +1,5 @@
 # Missing Content Audit
-Generated: Mon Dec  7 04:58:34 UTC 2026
+Generated: Tue Dec  8 08:53:40 UTC 2026
 
 - [ ] `apple-framework/playgrounds.md` (stub - 1 lines)
 - [ ] `apple-framework/learning-path.md` (stub - 1 lines)
